@@ -86,8 +86,8 @@
 @keyframes scorch{from{opacity:0}5%,100%{opacity:1}}
 @property --burn{syntax:'<percentage>';initial-value:0%;inherits:true}
 @keyframes burn{from{--burn:0%}to{--burn:100%}}
-.film-burn.active .emulsion{mask-image:linear-gradient(black,black),none;mask-size:100% 100%,calc(var(--burn)*2.05) calc(var(--burn)*2.55);mask-position:center;mask-repeat:no-repeat;mask-composite:exclude}
-.film-burn.active .ember{background:none center/calc(var(--burn)*2.05) calc(var(--burn)*2.55) no-repeat}
+.film-burn.active .emulsion{mask-image:linear-gradient(black,black),url(art-char.svg);mask-size:100% 100%,calc(var(--burn)*2.05) calc(var(--burn)*2.55);mask-position:center;mask-repeat:no-repeat;mask-composite:exclude}
+.film-burn.active .ember{background:url(art-ember.svg) center/calc(var(--burn)*2.05) calc(var(--burn)*2.55) no-repeat}
 .film-burn.active .caption{animation:hide 260ms both}
 .film-burn .underlay{position:absolute;inset:0;opacity:0;color:var(--ink);padding:10%;background:var(--paper);font-size:4.2cqw}
 .film-burn.active .underlay{animation:black 100ms 1440ms both}

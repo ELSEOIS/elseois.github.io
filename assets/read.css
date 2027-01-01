@@ -49,19 +49,19 @@ aside+aside{margin-top:1em}
 [data-theme=C] .tag:after{content:"";float:right;width:20%;height:1.4em;background:repeating-linear-gradient(90deg,#222 0 2px,transparent 2px 4px,#222 4px 7px,transparent 7px 8px)}
 [data-theme=C] article:before{position:absolute;content:"";left:-20px;top:130px;width:15px;height:100px;background:linear-gradient(90deg,#403630,#ded7c8,#786657);border-radius:2px}
 [data-theme=D] .heading{isolation:isolate;color:white;text-shadow:1px 2px 5px #111;min-height:26vw;padding:3vw 3vw 6vw;border:0}
-.cinema{position:absolute;inset:-3vw -6% 0;background:none center/cover;mask-image:linear-gradient(#000 72%,transparent);z-index:-1}
+.cinema{position:absolute;inset:-3vw -6% 0;background:url(stars.svg) center/cover;mask-image:linear-gradient(#000 72%,transparent);z-index:-1}
 [data-theme=D] .byline{color:white}
 [data-theme=E] .reader{background-color:#584437}
 [data-theme=E] article{width:min(78%,1120px)}
 [data-theme=E] .decor .quill{width:48px;height:60px}
 .envelope{position:absolute;top:78%;left:-39%;width:26%;aspect-ratio:1.6;background:linear-gradient(30deg,#241b19 49%,#a47c48 50%,#241b19 51%);transform:rotate(-27deg);box-shadow:0 8px 12px #160d0c;z-index:-1}
 .envelope:after{content:"";width:24%;clip-path:none;left:35%}
-.press{background:linear-gradient(90deg,#eedcc2 32%,transparent),none right center/60% auto no-repeat;filter:sepia(.8);font:bold 1.5em/2.5 var(--serif);text-align:left;border-block:5px double;padding:0;margin-bottom:.7em}
+.press{background:linear-gradient(90deg,#eedcc2 32%,transparent),url(evening.svg) right center/60% auto no-repeat;filter:sepia(.8);font:bold 1.5em/2.5 var(--serif);text-align:left;border-block:5px double;padding:0;margin-bottom:.7em}
 [data-theme=G] .heading{border-bottom:5px double}
 [data-theme=H] .heading,[data-theme=I] .heading{padding-left:40%;min-height:245px}
 [data-theme=H] .plant{inset:0 65% 5% 0}
-.album{position:absolute;inset:0 65% 16% 0;background:none center/cover;transform:rotate(-4deg);border:8px solid #f7e8ca;box-shadow:1px 2px 9px #4b2b15a6}
-.album:after{position:absolute;content:"";inset:-12px;background:none center/100% 100% no-repeat;filter:sepia(.45) brightness(.52)}
+.album{position:absolute;inset:0 65% 16% 0;background:url(evening.svg) center/cover;transform:rotate(-4deg);border:8px solid #f7e8ca;box-shadow:1px 2px 9px #4b2b15a6}
+.album:after{position:absolute;content:"";inset:-12px;background:url(art-mount.svg) center/100% 100% no-repeat;filter:sepia(.45) brightness(.52)}
 [data-theme=J] article{border-left:30px solid #5a2725;border-right:10px solid #a98861;outline:1px solid #553a26;outline-offset:-8px}
 [data-theme=J] article:before{position:absolute;content:"";top:6%;bottom:6%;left:-16px;border-left:4px double #efe6cc}
 [data-theme=J] article:after{content:"卷宗";position:absolute;right:-38px;top:8%;padding:15px 3px;background:#cfa976;writing-mode:vertical-rl;border-radius:0 10px 10px 0}

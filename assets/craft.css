@@ -36,9 +36,9 @@ header .brand .quill{background:#ed4540}
 .card .face:before,.card .reverse:before,.M .object:before,.N .object:after,.star-slide .object:before,.film-3 .object:before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(131deg,transparent 5%,#fff8 5.3%,#78532d45 5.6%,transparent 6.1% 93%,#684b3044 93.2%,#fff8 93.5%,transparent 94%);pointer-events:none}
 .card .reverse{background:linear-gradient(90deg,transparent 49%,#774f3230 49.4%,transparent 49.5%),var(--grain);place-items:end;padding:5%;font-family:"Segoe Script",cursive}
 .reverse:after{content:"";position:absolute;left:8%;top:15%;width:30%;height:60%;background:repeating-linear-gradient(transparent 0 6cqw,#93735466 6cqw 6.25cqw)}
-.P .scene{background-image:none}
-.photo-2 .scene{background-image:none;filter:none;background-position:center}
-.photo-3 .scene{inset:8% 62% 8% 5%;background-image:none;filter:none;outline:1.5cqw solid #f3e4cf;box-shadow:0 1cqw 1.3cqw 1.3cqw #55342099}
+.P .scene{background-image:url(art-dusk.jpg)}
+.photo-2 .scene{background-image:url(art-cloister.jpg);filter:none;background-position:center}
+.photo-3 .scene{inset:8% 62% 8% 5%;background-image:url(art-beacon.jpg);filter:none;outline:1.5cqw solid #f3e4cf;box-shadow:0 1cqw 1.3cqw 1.3cqw #55342099}
 .photo-3 .face:after{inset:-4% 82% 72% 12%;border-color:#504636;outline:.3cqw solid #cbbc9e}
 .photo-3 .caption{border-left:1px solid #7b5c41;padding-left:3%}
 .photo-3 .caption span,.S .caption span{font-size:3.35cqw;letter-spacing:.02em}
@@ -48,40 +48,40 @@ header .brand .quill{background:#ed4540}
 .P:not(.photo-3) .caption.extended{top:69%}
 .P:not(.photo-3) .caption.extended span{font-size:3cqw}
 .photo-3 .caption.extended strong,.S .caption.extended strong{font-size:3.6cqw}
-.card .album,.reader .album{background-image:none}
-[data-skin=photo-2] .album{background-image:none}
-[data-skin=photo-3] .album{background-image:none}
+.card .album,.reader .album{background-image:url(art-dusk.jpg)}
+[data-skin=photo-2] .album{background-image:url(art-cloister.jpg)}
+[data-skin=photo-3] .album{background-image:url(art-beacon.jpg)}
 /* Ivory mitres and separate relief strips. */
 .I .object{background:#f1ddbe radial-gradient(ellipse,#f7e8d5,#f2dcc1 75%,#d7b58d);outline:.6cqw double #c8a579}
 .relief,.relief i,.relief b,.relief:before,.relief:after{position:absolute;inset:0;pointer-events:none;background:center/100% 100% no-repeat}
 .relief:before,.relief:after{content:""}
-.ivory-wave .relief:after{inset:71.5% 2.8% 4.7%;background-image:none;mask-image:linear-gradient(transparent,#000 32%),linear-gradient(90deg,transparent 82%,#000 84%)}
-.ivory-wave .relief:before{inset:63% 3.1% 28.3% 81%;background-image:none;mask-image:linear-gradient(transparent,#000 38%)}
+.ivory-wave .relief:after{inset:71.5% 2.8% 4.7%;background-image:url(art-relief.jpg);mask-image:linear-gradient(transparent,#000 32%),linear-gradient(90deg,transparent 82%,#000 84%)}
+.ivory-wave .relief:before{inset:63% 3.1% 28.3% 81%;background-image:url(art-bud.jpg);mask-image:linear-gradient(transparent,#000 38%)}
 .ivory-wave .caption{bottom:17%}
-.ivory-leaf .relief:before{inset:4.8% 69% 4.9% 2.8%;background-image:none;mask-image:linear-gradient(90deg,#000 87%,transparent)}
-.ivory-leaf .relief:after{inset:4.8% 24% 78% 31%;background-image:none;mask-image:linear-gradient(transparent,#000 9% 86%,transparent)}
+.ivory-leaf .relief:before{inset:4.8% 69% 4.9% 2.8%;background-image:url(art-acanthus.jpg);mask-image:linear-gradient(90deg,#000 87%,transparent)}
+.ivory-leaf .relief:after{inset:4.8% 24% 78% 31%;background-image:url(art-frond.jpg);mask-image:linear-gradient(transparent,#000 9% 86%,transparent)}
 .ivory-leaf .caption{inset:15% 6% 7% 32%}
 .ivory-leaf .caption span{font-size:3.55cqw}
 .selected .ivory-leaf .caption{right:11%;left:32%;gap:1cqw}
-.ivory-vine .relief:before{inset:4% 2.5% 77%;background-image:none}
-.ivory-vine .relief:after{inset:75% 2.5% 4%;background-image:none}
-.ivory-vine .relief i{inset:22.8% 85.6% 24.7% 2.5%;background-image:none}
-.ivory-vine .relief b{inset:22.8% 2.5% 24.7% 83.5%;background-image:none}
+.ivory-vine .relief:before{inset:4% 2.5% 77%;background-image:url(art-north.jpg)}
+.ivory-vine .relief:after{inset:75% 2.5% 4%;background-image:url(art-south.jpg)}
+.ivory-vine .relief i{inset:22.8% 85.6% 24.7% 2.5%;background-image:url(art-west.jpg)}
+.ivory-vine .relief b{inset:22.8% 2.5% 24.7% 83.5%;background-image:url(art-east.jpg)}
 .ivory-vine .caption{inset:21% 16% 23%;gap:1cqw}
 .ivory-vine .caption strong{font-size:clamp(4cqw,calc(57cqw / var(--len)),6.5cqw)}
 .ivory-vine .caption span{font-size:3.4cqw}
 /* Sliding components and embossed seal */
-.letter .object,.letter .pocket,.letter .flap,.evidence .object,.evidence .pocket{background:#191618 none center/cover}
+.letter .object,.letter .pocket,.letter .flap,.evidence .object,.evidence .pocket{background:#191618 url(art-leather.jpg) center/cover}
 .letter .pocket,.evidence .pocket{background-blend-mode:normal}
 .letter .pocket{outline:none}
 .plant.specimen-1 b,.plant.specimen-2 b{mask-image:radial-gradient(ellipse 70% 65%,#000 60%,transparent)}
 .plant.specimen-1 .tip{mask-image:linear-gradient(90deg,transparent,#000 20%,transparent)}
 .about .woodcut{filter:contrast(1.12);mask-image:radial-gradient(ellipse 66% 68%,#000 60%,transparent)}
 .about .dossier svg{opacity:.46}
-.letter .flap{inset:0 75% 0 0;background:linear-gradient(45deg,transparent 46%,#d3b684 47%,#1c1413 48% 50%,#bf9a63 51%,transparent 52%) bottom/100% 50% no-repeat,linear-gradient(135deg,transparent 46%,#d3b684 47%,#1c1413 48% 50%,#bf9a63 51%,transparent 52%) top/100% 50% no-repeat,none center/cover}
-.letter .wax{left:14.2%;width:15%;top:50%;margin-top:-7.5%;background:#311417 none 28% 50%/111% 100%;border-radius:50%;filter:drop-shadow(0 .9cqw .6cqw #000)}
+.letter .flap{inset:0 75% 0 0;background:linear-gradient(45deg,transparent 46%,#d3b684 47%,#1c1413 48% 50%,#bf9a63 51%,transparent 52%) bottom/100% 50% no-repeat,linear-gradient(135deg,transparent 46%,#d3b684 47%,#1c1413 48% 50%,#bf9a63 51%,transparent 52%) top/100% 50% no-repeat,url(art-leather.jpg) center/cover}
+.letter .wax{left:14.2%;width:15%;top:50%;margin-top:-7.5%;background:#311417 url(art-lacquer.jpg) 28% 50%/111% 100%;border-radius:50%;filter:drop-shadow(0 .9cqw .6cqw #000)}
 .evidence .flap{right:76%}
-.evidence .wax{inset:20% auto auto 16.5%;height:60%;width:6%;background:none center/100% 100%;box-shadow:0 0 5px #000}
+.evidence .wax{inset:20% auto auto 16.5%;height:60%;width:6%;background:url(art-latch.jpg) center/100% 100%;box-shadow:0 0 5px #000}
 .evidence .flap:after,.archive-3 .main:after{content:"";position:absolute;inset:75% 40% 16% 22%;background:repeating-linear-gradient(90deg,#9a9489 0 1px,transparent 1px 2px,#9a9489 2px 4px,transparent 4px 6px)}
 .evidence .flap:before{content:"◇";font-size:7cqw;position:absolute;left:25%;top:12%;color:#eadcc8}
 .evidence .pocket{outline:1px dashed #b6946e88}
@@ -96,13 +96,13 @@ header .brand .quill{background:#ed4540}
 /* Each botanical specimen shares its own coordinate space across moving layers. */
 .plant{filter:none;mix-blend-mode:multiply}
 .plant b{position:absolute;inset:0;background:var(--motif) center/100% 100% no-repeat;transform-origin:36% 75%;filter:brightness(1.16) saturate(.76)}
-.plant.specimen-1{--motif:none}
-.plant.specimen-2{--motif:none}
-.plant.specimen-3{--motif:none}
+.plant.specimen-1{--motif:url(art-fern.jpg)}
+.plant.specimen-2{--motif:url(art-rose.jpg)}
+.plant.specimen-3{--motif:url(art-raven.jpg)}
 .plant .leaf.left{clip-path:polygon(0 0,54% 0,36% 19%,42% 42%,36% 74%,0 80%)}
 .plant .leaf.right{clip-path:polygon(54% 0,100% 0,100% 79%,36% 75%,42% 42%,36% 19%)}
 .plant .roots{clip-path:polygon(0 80%,36% 74%,100% 79%,100% 100%,0 100%)}
-.plant .tip{inset:0 -22.2% 87.73% 100%;background-image:none;transform-origin:-285% 610%}
+.plant .tip{inset:0 -22.2% 87.73% 100%;background-image:url(art-tip.jpg);transform-origin:-285% 610%}
 .plant .strap{clip-path:polygon(28% 74%,46% 76%,45% 81%,27% 79%)}
 .plant .stem{clip-path:polygon(0 0,40% 0,32% 34%,36% 51%,53% 51%,63% 48%,80% 59%,100% 58%,100% 68%,65% 68%,61% 100%,0 100%)}
 .plant .petal{transform-origin:59% 34%}
@@ -121,12 +121,12 @@ header .brand .quill{background:#ed4540}
 .S .object{outline:1px solid #80563277}
 [data-theme=H] .heading .plant{max-width:304px;max-height:265px;aspect-ratio:1.08}
 /* Newspaper, manuscript and film */
-.newspaper-1 .object:before{content:"";position:absolute;inset:5% 5% 78%;background:none center/cover;border-bottom:3px double}
+.newspaper-1 .object:before{content:"";position:absolute;inset:5% 5% 78%;background:url(art-shore.jpg) center/cover;border-bottom:3px double}
 .newspaper-1 .caption{inset:23% 4% 31%;gap:.5cqw}
 .newspaper-1 .caption strong{font-size:5.7cqw}
 .newspaper-1 .caption time,.newspaper-1 .caption small{font-size:2.7cqw}
 .newspaper-1 .caption span{font-size:3cqw}
-.newspaper-2 .object:before{background:none center/cover;filter:none;mix-blend-mode:multiply}
+.newspaper-2 .object:before{background:url(art-ruins.jpg) center/cover;filter:none;mix-blend-mode:multiply}
 .newspaper-2 .print{display:block;inset:71% 6% 9% 36%;columns:2}
 .newspaper-2 .caption{bottom:29%}
 .newspaper-2 .caption span{font-size:3.4cqw}
@@ -140,17 +140,17 @@ header .brand .quill{background:#ed4540}
 .M .object{background:repeating-linear-gradient(transparent 0 5.5cqw,#7f66484d 5.6cqw 5.8cqw),var(--grain)}
 .manuscript-1 .object:after{content:"";position:absolute;inset:12% 5%;transform:rotate(-8deg);background:repeating-linear-gradient(transparent 0 3cqw,#47322377 3cqw 3.4cqw);mask-image:linear-gradient(90deg,#000,transparent 22% 77%,#000)}
 .manuscript-4 .object{background:repeating-linear-gradient(90deg,transparent 0 6cqw,#963d3133 6cqw 6.3cqw),var(--grain)}
-.manuscript-4 .fold{background:none left bottom/54% 67% no-repeat,none left bottom/200% 24% no-repeat;mix-blend-mode:multiply;filter:none;opacity:.95}
+.manuscript-4 .fold{background:url(art-peak.jpg) left bottom/54% 67% no-repeat,url(art-ridge.jpg) left bottom/200% 24% no-repeat;mix-blend-mode:multiply;filter:none;opacity:.95}
 .manuscript-4 .fold{mask-image:radial-gradient(ellipse 52% 72% at left bottom,black 52%,transparent),linear-gradient(transparent 77%,#000 88%)}
-.manuscript-4 .fold+.fold{background:none right bottom/200% 24% no-repeat;mask-image:linear-gradient(transparent 77%,#000 88%)}
+.manuscript-4 .fold+.fold{background:url(art-ridge.jpg) right bottom/200% 24% no-repeat;mask-image:linear-gradient(transparent 77%,#000 88%)}
 .manuscript-4 .caption{inset:7% 5% 17% 25%;transform:none}
-.F .scene{background-image:none}
-.film-2 .scene,.film-1 .scene{background-image:none}
+.F .scene{background-image:url(stars.svg)}
+.film-2 .scene,.film-1 .scene{background-image:url(art-dusk.jpg)}
 .film-1 .scene{filter:grayscale(1) contrast(1.35)}
 .film-2 .scene{filter:saturate(1.55)}
-.star-slide .scene,.film-3 .scene{background-image:none;background-color:#111b32}
-.star-slide .scene:before,.film-3 .scene:before{content:"";position:absolute;inset:0 50% 0 0;background:none left/38% 100% no-repeat,none right/35% 100% no-repeat;mask-image:linear-gradient(90deg,#000 12%,transparent 37% 66%,#000 88%)}
-.star-slide .scene:after,.film-3 .scene:after{content:"";position:absolute;inset:0 0 0 50%;background:linear-gradient(90deg,#0005,transparent,#0004),none center/cover}
+.star-slide .scene,.film-3 .scene{background-image:url(stars.svg);background-color:#111b32}
+.star-slide .scene:before,.film-3 .scene:before{content:"";position:absolute;inset:0 50% 0 0;background:url(art-cosmos.jpg) left/38% 100% no-repeat,url(art-nebula.jpg) right/35% 100% no-repeat;mask-image:linear-gradient(90deg,#000 12%,transparent 37% 66%,#000 88%)}
+.star-slide .scene:after,.film-3 .scene:after{content:"";position:absolute;inset:0 0 0 50%;background:linear-gradient(90deg,#0005,transparent,#0004),url(stars.svg) center/cover}
 .star-slide .window,.film-3 .window{box-shadow:0 1px 1px #fff8,inset 0 0 3cqw #18151c}
 .star-slide .window:after,.film-3 .window:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,#13172a77 32% 68%,transparent);box-shadow:inset 0 0 3cqw #0a0c12}
 .star-slide .caption strong{font-size:clamp(4cqw,calc(73cqw / var(--len)),8.5cqw)}
@@ -163,50 +163,50 @@ header .brand .quill{background:#ed4540}
 
 /* Registered vector overlays. Artwork masters in artwork/plates.mjs. */
 .card .face,.card .reverse,.card.S .object,.N .object,.star-slide .object,.film-3 .object,.insert,.file:not(.main){
- background:none center/100% 100%,var(--grain)
+ background:url(art-deckle.svg) center/100% 100%,var(--grain)
 }
-.P .face:before,.P .reverse:before{background:none center/100% 100%;z-index:1}
+.P .face:before,.P .reverse:before{background:url(art-mount.svg) center/100% 100%;z-index:1}
 .P .reverse:after{width:34%;left:10%;top:17%;height:58%;border-right:1px solid #71453266}
 .P .reverse{padding:9%}
 .P .scene{box-shadow:inset 0 0 2cqw #181311b0,0 0 0 .28cqw #826b4a,0 0 0 .55cqw #fff2df}
-.photo-3 .face:after{background:none center/100% 100%;box-shadow:none;border:0;outline:0;filter:drop-shadow(.3cqw .6cqw .4cqw #241907a1);z-index:2}
+.photo-3 .face:after{background:url(art-clip.svg) center/100% 100%;box-shadow:none;border:0;outline:0;filter:drop-shadow(.3cqw .6cqw .4cqw #241907a1);z-index:2}
 .photo-3 .caption{background:repeating-linear-gradient(transparent 0 8cqw,#69432a25 8.1cqw 8.35cqw)}
-.letter .pocket,.evidence .pocket{background:none center/100% 100%,linear-gradient(#1c1819a6,#231c1fb0),#211c1b none center/100% auto}
+.letter .pocket,.evidence .pocket{background:url(art-gild.svg) center/100% 100%,linear-gradient(#1c1819a6,#231c1fb0),#211c1b url(art-leather.jpg) center/100% auto}
 .letter .flap{background:none;right:74%;clip-path:none}
-.letter .flap:before{content:"";position:absolute;inset:0;clip-path:polygon(0 0,100% 50%,0 100%);background:none center/100% 100%}
-.letter .wax,.envelope:after{background:none center/contain no-repeat;box-shadow:none;border-radius:0}
+.letter .flap:before{content:"";position:absolute;inset:0;clip-path:polygon(0 0,100% 50%,0 100%);background:url(art-flap.svg) center/100% 100%}
+.letter .wax,.envelope:after{background:url(art-wax.svg) center/contain no-repeat;box-shadow:none;border-radius:0}
 .letter .wax:after{content:'';position:absolute;inset:20%;mask:url(logo.svg) center/contain no-repeat;background:linear-gradient(135deg,#ffdf93,#c18e4a 60%,#ffe4ab);transform:rotate(14deg)}
 .letter.active .flap{backface-visibility:visible}
 .insert{color:#62381d;padding:7%;text-align:center}
 .insert:after{position:absolute;content:'';bottom:12%;width:7%;height:20%;mask:url(logo.svg) center/contain no-repeat;background:#81211b}
-.archive-2 .main{background:none center/100% 100%,linear-gradient(38deg,transparent 88%,#976538 89%,#eed7b7 95%),var(--grain)}
-.I .object{background:none center/100% 100%,radial-gradient(ellipse,#fff2dd,#f2dcc1 75%,#d7b58d)}
+.archive-2 .main{background:url(art-deckle.svg) center/100% 100%,linear-gradient(38deg,transparent 88%,#976538 89%,#eed7b7 95%),var(--grain)}
+.I .object{background:url(art-ivory.svg) center/100% 100%,radial-gradient(ellipse,#fff2dd,#f2dcc1 75%,#d7b58d)}
 .I .relief{mix-blend-mode:multiply;opacity:.89}
 .ivory-wave .relief:after,.ivory-wave .relief:before,.ivory-leaf .relief:before,.ivory-leaf .relief:after,.ivory-vine .relief>*,
 .ivory-vine .relief:before,.ivory-vine .relief:after{filter:brightness(1.13) saturate(.76)}
-.manuscript-1 .object{background:none center/100% 100%,none center/100% 100%,var(--grain)}
+.manuscript-1 .object{background:url(art-ruling.svg) center/100% 100%,url(art-deckle.svg) center/100% 100%,var(--grain)}
 .manuscript-1 .object:after{display:none}
 .manuscript-1 .caption{inset-inline:19%}
 .manuscript-1 .caption strong{font-size:clamp(4cqw,calc(53cqw / var(--len)),7cqw)}
 .manuscript-4 .object{background:var(--grain)}
-.manuscript-4 .fold,.manuscript-4 .fold+.fold{background:none left/200% 100%,none left/200% 100%,repeating-linear-gradient(90deg,transparent 0 6cqw,#963d3133 6cqw 6.25cqw),var(--grain);mask:none;opacity:1;mix-blend-mode:normal}
+.manuscript-4 .fold,.manuscript-4 .fold+.fold{background:url(art-summits.svg) left/200% 100%,url(art-deckle.svg) left/200% 100%,repeating-linear-gradient(90deg,transparent 0 6cqw,#963d3133 6cqw 6.25cqw),var(--grain);mask:none;opacity:1;mix-blend-mode:normal}
 .manuscript-4 .fold+.fold{background-position:right}
 .manuscript-4 .caption{bottom:21%;text-shadow:0 0 .35em #fff1d1}
 .manuscript-4.active .caption{animation:hide 360ms 500ms both alternate 2}
-.N .object{background:none center/100% 100%,var(--grain)}
+.N .object{background:url(art-deckle.svg) center/100% 100%,var(--grain)}
 .newspaper-3 .caption{clip-path:polygon(0 2%,12% 0,26% 1%,36% 0,56% 2%,76% 1%,98% 0,99% 50%,98% 98%,79% 99%,66% 96%,46% 99%,34% 97%,22% 98%,11% 96%,0 99%,1% 54%);padding-inline:3%}
 .newspaper-3 .caption:before{position:absolute;content:'';inset:5% 4%;border-block:3px double #7c502c55}
 .newspaper-3 .print{column-gap:62cqw;column-fill:balance}
 .N.active .caption{z-index:1}
 .plant.specimen-1 b,.plant.specimen-3 b{clip-path:none;mask-image:none;filter:none;background:var(--layer) center/100% 100% no-repeat}
-.plant .leaf.left{--layer:none}
-.plant .leaf.right{--layer:none}
-.plant .roots{--layer:none}
+.plant .leaf.left{--layer:url(art-fern-west.svg)}
+.plant .leaf.right{--layer:url(art-fern-east.svg)}
+.plant .roots{--layer:url(art-fern-main.svg)}
 .plant .tip{display:none}
-.plant .plume,.plant .glint{--layer:none}
+.plant .plume,.plant .glint{--layer:url(art-plume.svg)}
 .plant.specimen-3 .glint{mask-image:linear-gradient(105deg,transparent 40%,white 50%,transparent 60%);mask-size:300% 100%}
 .plant.specimen-3 .plume:before,.plant.specimen-3 .plume:after{display:none}
-.plant .strap{--layer:none;inset:74% 53% 21% 25%;z-index:2;rotate:7deg;box-shadow:0 1px 3px #25180c88}
+.plant .strap{--layer:url(art-strip.svg);inset:74% 53% 21% 25%;z-index:2;rotate:7deg;box-shadow:0 1px 3px #25180c88}
 .plant .foot{inset:75% 70% 20% 12%;rotate:44deg}
 .plant .shaft{inset:19% 19% 76% 61%;rotate:44deg}
 .plant.specimen-2 .petal{transform-origin:60% 35%}
@@ -217,9 +217,9 @@ header .brand .quill{background:#ed4540}
 .S .plant{transition:filter .35s;filter:sepia(.28) drop-shadow(.4cqw .65cqw .35cqw #3b231940)}
 .S.active .plant{filter:none;transition-duration:700ms}
 .F:not(.film-3,.star-slide) .object{mask-size:100% 100%,10% 100%;mask-image:linear-gradient(#000 0 3%,transparent 3% 10%,black 10% 90%,transparent 90% 97%,black 97%),linear-gradient(90deg,#000 0 32%,transparent 32% 67%,#000 67%);mask-repeat:repeat-x}
-.film-1 .scene{background-image:none}
+.film-1 .scene{background-image:url(art-negative.svg)}
 .film-2 .object{background:linear-gradient(#8b431d,#421f10 14% 86%,#a35121)}
-.F .scene:before{content:'';position:absolute;inset:0;background:none center/50% 100%;pointer-events:none}
+.F .scene:before{content:'';position:absolute;inset:0;background:url(art-wear.svg) center/50% 100%;pointer-events:none}
 .F .window{box-shadow:0 0 0 .48cqw #100e0e}
 .F .window:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse,#140e0b64,transparent 80%);box-shadow:inset 0 0 5cqw #09070b}
 .F.film-burn.active .underlay{line-height:1.6;overflow:hidden}
@@ -229,12 +229,12 @@ header .brand .quill{background:#ed4540}
 .leaving body{cursor:progress}
 .leaving .museum:after,.leaving .atlas:before{content:'';position:fixed;inset:0;background:#120d0b99;z-index:1;pointer-events:none;animation:black .27s both}
 .leaving:not([data-motion=simple]) .museum:after,.leaving:not([data-motion=simple]) .atlas:before{animation-duration:540ms}
-.sketch{background:none center/contain no-repeat;mask-image:radial-gradient(ellipse,#000 30%,transparent 76%);filter:none}
-.press{background-image:linear-gradient(90deg,#eedcc2 30%,transparent 63%),none}
-[data-skin=film-1] .cinema{background-image:none}
-[data-skin=film-2] .cinema{background-image:none}
-.cinema:after{content:'';position:absolute;inset:0;background:linear-gradient(100deg,#110d0caa,transparent),none center/100% 100%}
-.envelope{background:none center/100% 100%,linear-gradient(30deg,#241b19 49%,#a47c48 50%,#241b19 51%);left:-29%}
+.sketch{background:url(art-study.svg) center/contain no-repeat;mask-image:radial-gradient(ellipse,#000 30%,transparent 76%);filter:none}
+.press{background-image:linear-gradient(90deg,#eedcc2 30%,transparent 63%),url(art-shore.jpg)}
+[data-skin=film-1] .cinema{background-image:url(art-negative.svg)}
+[data-skin=film-2] .cinema{background-image:url(art-dusk.jpg)}
+.cinema:after{content:'';position:absolute;inset:0;background:linear-gradient(100deg,#110d0caa,transparent),url(art-wear.svg) center/100% 100%}
+.envelope{background:url(art-gild.svg) center/100% 100%,linear-gradient(30deg,#241b19 49%,#a47c48 50%,#241b19 51%);left:-29%}
 .about .vista{position:relative}
 .about .vista:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(170deg,transparent 0 2px,#d9384612 2px 3px);mask-image:linear-gradient(transparent,#000,transparent)}
 .about .woodcut{position:relative}
@@ -280,11 +280,11 @@ header .brand .quill{background:#ed4540}
  .card.P:not(.photo-3) .scene{bottom:34%}
 }
 .plant.specimen-2 b{filter:brightness(1.03) saturate(.9);mask-size:100% 100%;clip-path:none}
-.plant.specimen-2 .stem{mask-image:none}
-.plant.specimen-2 .outer{mask-image:none}
+.plant.specimen-2 .stem{mask-image:url(art-stalk.svg)}
+.plant.specimen-2 .outer{mask-image:url(art-bloom.svg)}
 .plant.specimen-2 .middle{mask-image:radial-gradient(ellipse 18% 16% at 59% 34%,#000 55%,transparent)}
 .plant.specimen-2 .core{mask-image:radial-gradient(ellipse 9% 10% at 59% 34%,#000 55%,transparent)}
-.plant.specimen-2 .loose{mask-image:none}
+.plant.specimen-2 .loose{mask-image:url(art-fallen.svg)}
 .plant.specimen-2 .stem:after{display:none}
 [data-theme=A] .decor svg{width:17%;left:-3%;transform:rotate(160deg)}
 [data-theme=A] .decor svg+svg{right:-3%;transform:scaleX(-1) rotate(160deg)}
