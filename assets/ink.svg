@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<filter id="wet" color-interpolation-filters="sRGB" x="-30%" y="-30%" width="160%" height="160%">
+ <feTurbulence type="fractalNoise" baseFrequency=".048" numOctaves="4" seed="17" result="water"/>
+ <feDisplacementMap in="SourceGraphic" in2="water" scale="58" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<g filter="url(#wet)" fill="black">
+ <path d="M42 87Q66 8 135 34Q178 16 190 76Q237 117 186 172Q170 209 132 200Q57 235 43 164Q7 139 42 87Z"/>
+ <circle cx="198" cy="74" r="9"/><circle cx="56" cy="44" r="8"/><circle cx="41" cy="190" r="6"/>
+ <path opacity=".56" d="M19 120Q11 31 130 21Q210 33 214 121Q204 218 80 205Q16 183 19 120Z"/>
+</g></svg>

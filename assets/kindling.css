@@ -1,0 +1,57 @@
+/* VOL.01 — the static atlas stays underneath the transparent live layers. */
+.atlas{background-image:url(atlas.webp)}
+@media(max-width:760px){
+ .atlas{background-image:url(coast-small.webp)}
+ .atlas:after{background-image:url(atlas-small.webp)}
+ .hero{background-image:radial-gradient(ellipse at 23% 54%,#070604d4,transparent 47%),url(atlas-small.webp)}
+}
+.relight{display:inline-block;margin-top:1em;color:#ed6656;border-bottom:1px solid #913330;letter-spacing:.18em;padding:.45em .8em}
+.relight:hover,.relight:focus-visible{color:#ffddad}
+/* Never show the unshifted atlas through an empty canvas. */
+.home-pending .hero,.hero:has(.live-art){background:#09090a}
+.home-wake body{visibility:hidden}
+.home-wake{background:#000}
+.home-pending .live-art{opacity:0}
+@media(prefers-reduced-motion:no-preference){
+ .live-art{transition:opacity .18s ease-out}
+}
+.live-art{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.live-art canvas{display:block;width:100%;height:100%;transform-origin:0 0}
+html.kindling:not(.sizing){overflow:hidden;overscroll-behavior:none}
+.kindling header,.kindling .down{opacity:var(--nav,0)}
+.kindling #recent{opacity:var(--map,0)}
+html.kindling:not(.sizing) body{position:relative;width:var(--page-width)}
+.kindling .wordmark>*:not(h1){opacity:var(--caption,0)}
+
+.kindling .wordmark h1{opacity:var(--letters,0)}
+.kindling .wordmark h1.igniting{
+ color:transparent;background-image:var(--ink-fire);background-clip:text;
+ text-shadow:none;filter:drop-shadow(1px 2px 5px #000a);
+}
+.kindling .hero{mask-image:none}
+@media(max-width:760px){
+ .kindling .hero{mask-image:linear-gradient(black 91%,transparent)}
+}
+#wake{position:fixed;inset:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;border:none;padding:0;background:transparent;color:white;touch-action:none;user-select:none;-webkit-touch-callout:none;overflow:hidden;outline:none}
+#wake::backdrop{background:transparent}
+#wake canvas{width:100%;height:100%;position:absolute;inset:0}
+#wake div{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);text-align:center;letter-spacing:.32em;font:18px/2 var(--serif);white-space:nowrap;opacity:0}
+#wake small{display:block;font-size:11px;letter-spacing:.31em;opacity:.66}
+#wake i{position:absolute;width:48px;height:48px;border-radius:50%;background:conic-gradient(white var(--progress),transparent 0);mask-image:radial-gradient(closest-side,transparent 90%,black 93% 97%,transparent);transform:translate(-50%,-50%);pointer-events:none;opacity:0}
+
+.atlas-fallback .atlas{background-image:url(hero.png)}
+@media(max-width:760px){
+ .atlas-fallback .atlas{background-image:url(1.png)}
+ .atlas-fallback .atlas:after{background-image:url(hero.png)}
+ .atlas-fallback .hero{background-image:radial-gradient(ellipse at 23% 54%,#070604d4,transparent 47%),url(hero.png)}
+}
+@media(max-width:760px){
+ :is(.home-pending .hero,.hero:has(.live-art)) .down{top:79%;left:80%;white-space:nowrap;color:#402219;text-shadow:0 1px 3px #ffedd6}
+ :is(.home-pending .hero,.hero:has(.live-art)) .wordmark{top:55%;width:59vw;left:9%;background:none;isolation:isolate}
+ :is(.home-pending .hero,.hero:has(.live-art)) .wordmark:before{content:"";position:absolute;inset:-22% -23% -35% -30%;z-index:-1;background:radial-gradient(ellipse,#100b09ec 8%,#100b0999 38%,transparent 70%)}
+ :is(.home-pending .hero,.hero:has(.live-art)) .wordmark div{color:#ff7763;text-shadow:1px 2px 4px #000}
+}
+
+#wake:before{content:"";position:fixed;inset:0;background:#000;opacity:var(--veil,1);pointer-events:none}
+.kindling .wordmark>div,.kindling .wordmark>p{opacity:1}
+.kindling .hero:has(.live-art) .wordmark:before{opacity:var(--letters,0)}
